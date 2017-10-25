@@ -1,7 +1,7 @@
 ## GitHub
 A GitHub is a must for not only Spectator Web but also any CS project you contribute to. Having started as a developer’s collaborative platform, GitHub is now the largest online storage space of collaborative works that exists in the world.  
 
-If you do not have a GitHub account, create one. Then follow this entire [tutorial](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) to learn the basics of using GitHub. 
+If you do not have a GitHub account, create one. Then follow this entire [tutorial](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) to learn the basics of using GitHub (will take a solid half hour).
 
 ## Your First Project!
 The current purpose of this repository is for information/reference. You will use it to further train your GitHub skills.
