@@ -1,4 +1,3 @@
-## Welcome
-[[Home]]
-## Onboarding 
-[[GitHub]]
+* [[Home]]
+* [[Onboarding]]
+  * [[GitHub]]
