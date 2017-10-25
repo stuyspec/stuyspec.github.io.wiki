@@ -1,2 +1,2 @@
 ## Onboarding 
-[[Github]]
+[[GitHub]]
