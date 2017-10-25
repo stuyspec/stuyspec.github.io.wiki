@@ -1,5 +1,6 @@
 * [[Home]]
-  * [[Overview]]
+* [[Overview]]
+  * [[Structure]]
 * [[For the Interns]]
   * [[GitHub]]
   * [[Mini Project]]
