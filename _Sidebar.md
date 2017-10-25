@@ -1,3 +1,4 @@
 * [[Home]]
-* [[Onboarding]]
+* [[For the Interns]]
   * [[GitHub]]
+  * [[Mini Project]]
