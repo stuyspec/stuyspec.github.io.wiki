@@ -4,3 +4,4 @@
 * [[For the Interns]]
   * [[GitHub]]
   * [[Mini Project]]
+* [[Minutes]]
