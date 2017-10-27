@@ -12,7 +12,7 @@ Read through the online PDF at your own pace (though we recommend one hour a day
 3. You do not have to finish the PDF by the time we get you in development; we understand that different people learn at different rates. We just want to see you put in the effort and grow as problem-solvers.
 
 ## JavaScript
-We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best.
+We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best. However, you can take any path you want.
 
 ### Directions
 1. Make an account at [freeCodeCamp](freecodecamp.org).
