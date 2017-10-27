@@ -1,5 +1,6 @@
 # Ruby
-We recommend the beginners start with Ruby (later turning into Rails, a web framework written in Ruby). The book linked below does an amazing job of teaching you the three most essential skills that a beginning programmer needs to know: reading and writing, attention to detail, and spotting differences.
+Anyone who considers himself/herself a beginner, or does not know/is learning their first programming language, we strongly suggest you start with Ruby. The book linked below does an amazing job of teaching you the three most essential skills that a beginning programmer needs to know: reading and writing, attention to detail, and spotting differences. Moreover, Ruby is a great programming language for beginners.  
+
 [Learn Ruby the Hard Way](https://learnrubythehardway.org/book/)
 
 ### Directions
@@ -9,7 +10,7 @@ Read through the online PDF at your own pace (though we recommend one hour a day
 3. You do not have to finish the PDF by the time we get you in development; we understand that different people learn at different rates. We just want to see you put in the effort and grow as problem-solvers.
 
 # JavaScript
-We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best.
+Those who are more advanced in the computer science industry (has made a project or two on their own, comfortable with at least one programming language) should join our JavaScript team. We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best.
 
 ### Directions
 1. Make an account at [freeCodeCamp](freecodecamp.org).
