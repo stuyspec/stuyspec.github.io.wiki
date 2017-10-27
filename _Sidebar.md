@@ -3,5 +3,5 @@
   * [[Structure]]
 * [[For the Interns]]
   * [[GitHub]]
-  * [[Mini Project]]
+  * [[Learning]]
 * [[Minutes]]
