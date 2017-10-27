@@ -4,7 +4,7 @@ We recommend the beginners start with Ruby (later turning into Rails, a web fram
 
 ### Directions
 Read through the online PDF at your own pace (though we recommend one hour a day). And by read through, we mean **do all fifty-two exercises**. This seems crazy at first. However, here are some reasons why you should seriously consider doing this:
-1. Just start slow! Do an exercise or two a day. You will begin to realize that the exercises are not actually that long. If you are a fan of computer science, you will basically lose track of time in this learning experience.
+1. Just start slow! Do an exercise or two a day. You will begin to realize that the exercises are not actually that long. If you are a fan of computer science, you will basically lose track of time in this learning experience. Most people finish the PDF in two to three weeks.
 2. This book is not useful only for learning Ruby. It will help you become a good programmer and problem-solver overall, and will propel you in front of your peers in StuyCS.
 3. You do not have to finish the PDF by the time we get you in development; we understand that different people learn at different rates. We just want to see you put in the effort and grow as problem-solvers.
 
