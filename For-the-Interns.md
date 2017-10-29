@@ -1,3 +1,5 @@
 Welcome interns!
 
-You are currently in a trial period. When you complete Task 1 (GitHub) and Task 2 (Mini Project), you will officially be part of the development team!
+In a real company, interns work on projects for a training period. When the intern performs well, he or she is given a job offer at that company.
+
+Spectator Web works in the same way. We have two tasks: [[GitHub]], and a mini-project. Both require a good amount of training and experience, but we have given you a few resources to start.
