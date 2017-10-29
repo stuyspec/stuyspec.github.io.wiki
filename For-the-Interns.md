@@ -1,4 +1,4 @@
-Welcome interns!
+# Welcome to Spectator Web!
 
 In a real company, interns work on projects for a training period. When the intern performs well, he or she is given a job offer at that company.
 
