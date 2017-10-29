@@ -1,6 +1,8 @@
 Anyone who considers himself/herself a beginner, or does not know/is learning their first programming language, we strongly suggest you start with Ruby. Those who are more advanced in the computer science industry (has made a project or two on their own, comfortable with at least one programming language) should join our JavaScript team.
 
 ## Ruby
+It will take Ruby Interns a bit more time to learn their language (and programming in general) than the JavaScript interns. However, it is a small step from Ruby to Rails, and you will find yourself working on the Rails codebase in no time. However, this is not the case for JavaScript interns. So Ruby interns, hang in there!
+
 The book linked below does an amazing job of teaching you the three most essential skills that a beginning programmer needs to know: reading and writing, attention to detail, and spotting differences. Moreover, Ruby is a great programming language for beginners.  
 
 [Learn Ruby the Hard Way](https://learnrubythehardway.org/book/)
