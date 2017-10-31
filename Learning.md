@@ -17,7 +17,7 @@ Read through the online PDF at your own pace (though we recommend one hour a day
 We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best. However, you can take any path you want.
 
 ### Directions for freeCodeCamp
-1. Make an account at [freeCodeCamp](freecodecamp.org).
+1. Make an account at [freeCodeCamp](https://freecodecamp.org).
 2. Go to **Map** in the top navigation bar, and find the "Basic JavaScript" course.
 3. On you go! Just start slow! Do an exercise or two a day. You will begin to realize that the exercises are not actually that long. If you are a fan of computer science, you will basically lose track of time in this learning experience.
 
