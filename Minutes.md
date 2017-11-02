@@ -5,7 +5,7 @@ While most information is put into the rest of the Wiki, this page is for tempor
 - Overview of what went down.
 
 - Jason Kao demos the forking/PR activity.
-- Jerry demos the Rails blog project.
+- Jerry demos the Rails blog project. [[https://github.com/jerry1ye10/blog-]]
 - Jason Lin demos the React todo-list project.
 - Jason Kao demos the Redux todo-list.
 
