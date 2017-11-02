@@ -1,9 +1,15 @@
 While most information is put into the rest of the Wiki, this page is for temporary notes/plans.
 
 ### Plan for Thursday, 11/2 Meeting
-- fork/PR live demonstration
-- what programming languages do you guys know?
-- it’s not about solving them but about thinking through them
-- Nich schpeel --> editor! or EIT. plucker & situation.
-- stickers?
-- demo of rails blog and React To-do, contrast w pure javascript? Redux?
+
+- Overview of what went down.
+
+- Jason Kao demos the forking/PR activity.
+- Jerry demos the Rails blog project.
+- Jason Lin demos the React todo-list project.
+- Jason Kao demos the Redux todo-list.
+
+- Editor stuff. 
+  - Talk about what it's like being an editor
+  - Editor form
+  - a nugget of opinion from Jason about college and being an editor
