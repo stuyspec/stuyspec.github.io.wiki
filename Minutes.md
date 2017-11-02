@@ -13,3 +13,4 @@ While most information is put into the rest of the Wiki, this page is for tempor
   - Talk about what it's like being an editor
   - Editor form
   - a nugget of opinion from Jason about college and being an editor
+  - nuggets of wisdom about college from George
