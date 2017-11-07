@@ -8,4 +8,4 @@ While most information is put into the rest of the Wiki, this page is for tempor
 - Jason Lin demos the React project.
 - Jason Kao demos the Redux addition.
 
-- khoot off GitHub stickers
+- khoot off GitHub stickers (+ problem_solving?)
