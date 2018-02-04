@@ -14,10 +14,14 @@ Read through the online PDF at your own pace (though we recommend one hour a day
 3. You do not have to finish the PDF by the time we get you in development; we understand that different people learn at different rates. We just want to see you put in the effort and grow as problem-solvers.
 
 ## JavaScript
-We recommend using freeCodeCamp to learn JavaScript (later turning into React, Facebook's JS framework). freeCodeCamp has amazing articles and tutorials, and their JavaScript course is one of the best. However, you can take any path you want.
+We recommend using the freeCodeCamp Beta to learn JavaScript. freeCodeCamp has amazing articles and tutorials, and their JavaScript and React courses are two of the best.
 
 ### Directions for freeCodeCamp
-1. Make an account at [freeCodeCamp](https://freecodecamp.org).
-2. Go to **Map** in the top navigation bar, and find the "Basic JavaScript" course.
-3. On you go! Just start slow! Do an exercise or two a day. You will begin to realize that the exercises are not actually that long. If you are a fan of computer science, you will basically lose track of time in this learning experience.
+1. Sign up with e-mail at [freeCodeCamp Beta](https://beta.freecodecamp.org).
+2. Go to **Map** in the top navigation bar, and find the "JavaScript Algorithms and Data Structures" section.
+3. Complete `Basic JavaScript`.
+4. Complete `ES6`.
+5. Go to the "Front End Libraries" section and complete `React`.
+
+On you go! Just start slow! Do an exercise or two a day. You will begin to realize that the exercises are not actually that long. If you are a fan of computer science, you will basically lose track of time in this learning experience.
 
